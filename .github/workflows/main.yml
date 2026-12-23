@@ -1,4 +1,7 @@
 name: Build OVI Android APK
+      - name: Build APK
+       run: buildozer android debug
+  workflow_dispatch:
 "on":
   workflow_dispatch:
 jobs:
